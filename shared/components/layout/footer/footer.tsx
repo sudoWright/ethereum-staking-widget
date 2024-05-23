@@ -45,14 +45,14 @@ export const Footer: FC = () => {
       <LogoLidoStyle />
       <FooterLink
         data-testid="termsOfUse"
-        href={`${config?.rootOrigin || ''}/terms-of-use`}
+        href={`${config.rootOrigin}/terms-of-use`}
       >
         Terms of Use
       </FooterLink>
       <LinkDivider />
       <FooterLink
         data-testid="privacyNotice"
-        href={`${config?.rootOrigin || ''}/privacy-notice`}
+        href={`${config.rootOrigin}/privacy-notice`}
         $marginRight="auto"
       >
         Privacy Notice

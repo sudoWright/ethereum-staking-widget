@@ -27,7 +27,7 @@ export const HowCanIUnstakeSteth: FC = () => {
         to unstake stETH and receive ETH at a 1:1 ratio. Also, you can exchange
         stETH on{' '}
         <OuterLink
-          href={`${config?.rootOrigin || ''}/lido-ecosystem?tokens=stETH&categories=Get`}
+          href={`${config.rootOrigin}/lido-ecosystem?tokens=stETH&categories=Get`}
           data-matomo={
             MATOMO_CLICK_EVENTS_TYPES.faqHowCanIUnstakeStEthIntegrations
           }
