@@ -10,14 +10,14 @@ export const HowCanIUseWsteth: FC = () => {
       <p>
         wstETH is useful across{' '}
         <Link
-          href={`${config.rootOrigin}/lido-ecosystem?networks=arbitrum%2Coptimism`}
+          href={`${config?.rootOrigin || ''}/lido-ecosystem?networks=arbitrum%2Coptimism`}
           data-matomo={MATOMO_CLICK_EVENTS_TYPES.faqHowCanIUseWstethL2}
         >
           L2
         </Link>{' '}
         and other{' '}
         <Link
-          href={`${config.rootOrigin}/lido-ecosystem?tokens=wstETH`}
+          href={`${config?.rootOrigin || ''}/lido-ecosystem?tokens=wstETH`}
           data-matomo={
             MATOMO_CLICK_EVENTS_TYPES.faqHowCanIUseWstethDefiProtocols
           }

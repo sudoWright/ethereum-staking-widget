@@ -25,7 +25,7 @@ export const HowCanIGetWsteth: FC = () => {
         </LocalLink>{' '}
         or{' '}
         <OuterLink
-          href={`${config.rootOrigin}/lido-ecosystem?tokens=wstETH&categories=Get`}
+          href={`${config?.rootOrigin || ''}/lido-ecosystem?tokens=wstETH&categories=Get`}
           data-matomo={MATOMO_CLICK_EVENTS_TYPES.faqHowCanIGetStEthIntegrations}
         >
           DEX Lido integrations

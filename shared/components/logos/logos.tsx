@@ -18,7 +18,7 @@ export const LogoLDOPL: LogoComponent = (props) => {
 
 export const LogoLido: FC<HTMLAttributes<HTMLDivElement>> = (props) => (
   <LogoLidoStyle {...props}>
-    <Link href={config.rootOrigin}>
+    <Link href={config?.rootOrigin || ''}>
       <LidoLogo data-testid="lidoLogo" />
     </Link>
   </LogoLidoStyle>

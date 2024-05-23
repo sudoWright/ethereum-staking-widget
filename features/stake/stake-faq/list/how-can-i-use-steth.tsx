@@ -10,7 +10,7 @@ export const HowCanIUseSteth: FC = () => {
       <p>
         You can use your stETH as collateral, for lending, and{' '}
         <Link
-          href={`${config.rootOrigin}/lido-ecosystem`}
+          href={`${config?.rootOrigin || ''}/lido-ecosystem`}
           data-matomo={MATOMO_CLICK_EVENTS_TYPES.faqHowCanIUseSteth}
         >
           more
