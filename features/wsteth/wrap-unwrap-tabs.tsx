@@ -28,10 +28,10 @@ export const WrapUnwrapTabs = ({ mode }: WrapUnwrapLayoutProps) => {
         <GoerliSunsetBanner />
         <Wallet />
         {isUnwrapMode ? <UnwrapForm /> : <WrapForm />}
+        <OnlyInfraRender renderIPFS={<FaqPlaceholder />}>
+          <WrapFaq />
+        </OnlyInfraRender>
       </NoSsrWrapper>
-      <OnlyInfraRender renderIPFS={<FaqPlaceholder />}>
-        <WrapFaq />
-      </OnlyInfraRender>
     </>
   );
 };

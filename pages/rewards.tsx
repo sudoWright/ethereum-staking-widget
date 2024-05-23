@@ -3,6 +3,8 @@ import Head from 'next/head';
 import { Layout } from 'shared/components';
 import { TopCard, RewardsList } from 'features/rewards/features';
 import RewardsHistoryProvider from 'providers/rewardsHistory';
+
+import NoSSRWrapper from 'shared/components/no-ssr-wrapper';
 import { Fallback } from 'shared/wallet';
 import { GoerliSunsetBanner } from 'shared/banners/goerli-sunset';
 
@@ -24,7 +26,9 @@ const Rewards: FC = () => {
       <RewardsHistoryProvider>
         <Fallback />
         <GoerliSunsetBanner />
-        <TopCard />
+        <NoSSRWrapper>
+          <TopCard />
+        </NoSSRWrapper>
         <RewardsList />
       </RewardsHistoryProvider>
     </Layout>

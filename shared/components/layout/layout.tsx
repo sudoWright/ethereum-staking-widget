@@ -5,6 +5,7 @@ import { ContainerProps } from '@lidofinance/lido-ui';
 import { config } from 'config';
 
 import { IPFSInfoBox } from 'features/ipfs/ipfs-info-box';
+import NoSSRWrapper from 'shared/components/no-ssr-wrapper';
 
 import { Header } from './header/header';
 import { Footer } from './footer/footer';
@@ -27,7 +28,9 @@ export const Layout: FC<PropsWithChildren<Props>> = (props) => {
 
   return (
     <>
-      <Header />
+      <NoSSRWrapper>
+        <Header />
+      </NoSSRWrapper>
       <Main size={containerSize}>
         {config.ipfsMode && (
           <IPFSInfoBoxOnlyMobileAndPortableWrapper>
@@ -38,7 +41,9 @@ export const Layout: FC<PropsWithChildren<Props>> = (props) => {
         <LayoutSubTitleStyle>{subtitle}</LayoutSubTitleStyle>
         {children}
       </Main>
-      <Footer />
+      <NoSSRWrapper>
+        <Footer />
+      </NoSSRWrapper>
     </>
   );
 };

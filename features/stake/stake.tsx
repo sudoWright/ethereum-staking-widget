@@ -15,11 +15,11 @@ export const Stake = () => {
       <GoerliSunsetBanner />
       <NoSSRWrapper>
         <StakeForm key={key} />
+        <LidoStats />
+        <OnlyInfraRender renderIPFS={<FaqPlaceholder />}>
+          <StakeFaq />
+        </OnlyInfraRender>
       </NoSSRWrapper>
-      <LidoStats />
-      <OnlyInfraRender renderIPFS={<FaqPlaceholder />}>
-        <StakeFaq />
-      </OnlyInfraRender>
     </>
   );
 };
