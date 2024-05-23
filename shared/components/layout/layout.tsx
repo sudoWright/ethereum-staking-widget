@@ -28,9 +28,7 @@ export const Layout: FC<PropsWithChildren<Props>> = (props) => {
 
   return (
     <>
-      <NoSSRWrapper>
-        <Header />
-      </NoSSRWrapper>
+      <Header />
       <Main size={containerSize}>
         {config.ipfsMode && (
           <IPFSInfoBoxOnlyMobileAndPortableWrapper>
